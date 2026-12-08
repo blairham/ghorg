@@ -5,6 +5,13 @@ release-please writes each section from the Conventional Commit titles of
 the pull requests it carries (see CONTRIBUTING.md); edit a title, not this
 file.
 
+## [0.1.7](https://github.com/blairham/ghorg/compare/v0.1.6...v0.1.7) (2026-12-08)
+
+
+### Fixed
+
+* **deps:** golang.org/x/net 0.60.0 (five HTTP/2 advisories) and klauspost/compress 1.18.7 (GO-2026-5841); osv-scanner.toml records the two advisories with no fix, which reach only GoReleaser's tool graph ([6124a93](https://github.com/blairham/ghorg/commit/6124a93ddf57009145d19039430b10a26b882c21))
+
 ## [0.1.6] - 2026-10-09
 
 ### Security
