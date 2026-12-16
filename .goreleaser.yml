@@ -59,6 +59,9 @@ homebrew_bottles:
     homepage: https://github.com/blairham/ghorg
     description: Quickly clone an entire org/users repositories into one directory
     license: Apache-2.0
+    # Bottles live on ghcr.io, so Homebrew reads their manifests.
+    bottles:
+      github_packages: blairham/ghorg
     test: |
       system "#{bin}/ghorg", "version"
 
