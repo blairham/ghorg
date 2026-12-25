@@ -5,6 +5,19 @@ release-please writes each section from the Conventional Commit titles of
 the pull requests it carries (see CONTRIBUTING.md); edit a title, not this
 file.
 
+## [0.2.0](https://github.com/blairham/ghorg/compare/v0.1.6...v0.2.0) (2026-12-25)
+
+
+### Added
+
+* **release:** host the homebrew bottles on GitHub Packages ([#117](https://github.com/blairham/ghorg/issues/117)) ([649043c](https://github.com/blairham/ghorg/commit/649043cce46ba9480d02275c11ad6e1a3ef78b59))
+
+
+### Fixed
+
+* **deps:** bump Go to 1.27.5 and golang.org/x/net to v0.64.0 ([#119](https://github.com/blairham/ghorg/issues/119)) ([210f86d](https://github.com/blairham/ghorg/commit/210f86d6f478e2e00de37b6ea52ffe0dddcf30da))
+* **deps:** golang.org/x/net 0.60.0 (five HTTP/2 advisories) and klauspost/compress 1.18.7 (GO-2026-5841); osv-scanner.toml records the two advisories with no fix, which reach only GoReleaser's tool graph ([6124a93](https://github.com/blairham/ghorg/commit/6124a93ddf57009145d19039430b10a26b882c21))
+
 ## [0.1.6] - 2026-10-09
 
 ### Security
