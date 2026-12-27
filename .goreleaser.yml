@@ -43,8 +43,10 @@ archives:
 # pours bottles made from the release's darwin and linux ghorg binaries, the
 # way homebrew-core ships a CLI, rather than a formula that only downloads a
 # prebuilt archive (what the deprecated `brews` wrote). homebrew_bottles comes
-# from blairham/goreleaser (goreleaser/goreleaser#7342), which release.yml
-# selects with goreleaser-ref; the official GoReleaser rejects this section.
+# from blairham/goreleaser (goreleaser/goreleaser#7342), whose release
+# go-release.yml runs by default; the official GoReleaser rejects this section.
+# HOMEBREW_TAP_TOKEN is the short-lived token go-release.yml mints from the
+# release app, not a repository secret.
 #
 # Note there is no quarantine hook here: casks flag their downloads with
 # com.apple.quarantine and need it stripped, formulae do not.

@@ -29,7 +29,7 @@ concurrency:
 jobs:
   ci:
     name: CI
-    uses: blairham/.github/.github/workflows/go-ci.yml@2153272b0201b125bdc7e86f60741df1be8a6f6d # v0.0.8
+    uses: blairham/.github/.github/workflows/go-ci.yml@f94bb921c3a450d85b8eb85c4c60317a3124f6e0 # v0.0.9
     with:
       os: '["ubuntu-latest", "macos-latest"]'
       # The git tests make real commits, so the runner needs an identity and
@@ -45,7 +45,7 @@ jobs:
   image:
     name: Image
     needs: ci
-    uses: blairham/.github/.github/workflows/go-image.yml@2153272b0201b125bdc7e86f60741df1be8a6f6d # v0.0.8
+    uses: blairham/.github/.github/workflows/go-image.yml@f94bb921c3a450d85b8eb85c4c60317a3124f6e0 # v0.0.9
     with:
       run: ${{ needs.ci.outputs.code == 'true' }}
       targets: '["ghorg"]'
