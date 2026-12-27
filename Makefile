@@ -4,7 +4,8 @@
 
 # .goreleaser.yml uses homebrew_bottles, which only blairham/goreleaser parses
 # (goreleaser/goreleaser#7342); the official one pinned in go.mod rejects the
-# config. Point this at a build of blairham/goreleaser to use the targets below.
+# config. Point this at a blairham/goreleaser release binary (the one
+# go-release.yml installs) to use the targets below.
 GORELEASER ?= go tool goreleaser
 
 ## Build targets
